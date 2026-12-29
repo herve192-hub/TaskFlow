@@ -81,7 +81,7 @@ services:
   # lists topics. Plaintext and replication factor one are local-only choices;
   # kafka-data retains events across restarts, without production redundancy.
   kafka:
-    image: apache/kafka:4.1.0@sha256:bff074a5d0051dbc0bbbcd25b045bb1fe84833ec0d3c7c965d1797dd289ec88f
+    image: apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
     container_name: taskflow-kafka
     restart: unless-stopped
 
